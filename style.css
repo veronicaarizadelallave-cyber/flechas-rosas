@@ -1,0 +1,917 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff7fa;
+  color: #333333;
+}
+
+h1 {
+  text-align: center;
+  color: #d63384;
+  font-size: 50px;
+  margin-top: 20px;
+}
+
+p {
+  text-align: center;
+  font-size: 22px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+nav {
+    margin-top: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333333;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #d63384;
+}
+ .hero {
+    min-height: 600px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("portada.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}.hero h2 {
+    color:white;
+    font-size: 48px;
+}
+
+.hero p {
+    color:white;
+    font-size: 22px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #d63384;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.boton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background-color: #d63384;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 18px;
+}
+
+.boton:hover {
+    opacity: 0.85;
+}
+.historia {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.historia h2 {
+    font-size: 36px;
+    color: #d63384;
+}
+
+.historia p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.secciones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 70px 30px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.tarjeta h3 {
+    color: #d63384;
+    font-size: 22px;
+}
+
+.juntas {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #fde7f0;
+}
+
+.juntas h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+.blog {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+
+.blog h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+
+.blog p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.contacto {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.contacto h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+
+.contacto p {
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+footer h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: white;
+}
+
+.redes {
+    margin: 25px 0;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+.redes a:hover {
+    color: #f5a3c7;
+}
+
+.copyright {
+    font-size: 14px;
+    margin-top: 30px;
+}
+.logo {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin: 10px auto 5px;
+}
+nav {
+    margin-top: 25px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d63384;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    color: #8b1e4f;
+}
+.que-hacemos {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #fff7fa;
+}
+
+.que-hacemos h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+
+.intro-seccion {
+    font-size: 21px;
+    margin-bottom: 35px;
+}
+
+.tarjeta {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+.por-que-arco {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.por-que-arco h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+
+.por-que-arco p {
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.destacado {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.frase-arco {
+    color: #d63384;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 35px !important;
+}
+.linfedema {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #fde7f0;
+}
+
+.linfedema h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+
+.linfedema p {
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.linfedema .destacado {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.aviso {
+    font-size: 14px;
+    font-style: italic;
+    color: #666666;
+    margin-top: 35px !important;
+}
+.unete {
+    padding: 90px 20px;
+    text-align: center;
+    background-color: #fff7fa;
+}
+
+.unete h2 {
+    color: #d63384;
+    font-size: 38px;
+}
+
+.unete p {
+    max-width: 750px;
+    margin: 20px auto;
+    line-height: 1.7;
+}
+
+.frase-unete {
+    font-size: 22px;
+    font-weight: bold;
+    color: #d63384;
+    margin-top: 30px !important;
+}
+
+/* TELÉFONOS IMPORTANTES */
+
+.telefonos {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #fff7fa;
+}
+
+.telefonos h2 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.intro-telefonos {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.tarjeta-telefono {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.tarjeta-telefono h3 {
+    color: #d63384;
+    font-size: 23px;
+}
+
+.numero {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.tarjeta-telefono a {
+    display: inline-block;
+    background-color: #d63384;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 30px;
+}
+
+.tarjeta-telefono a:hover {
+    background-color: #ad2869;
+}
+
+.emergencia {
+    border: 3px solid #d63384;
+}
+
+.emergencia .numero {
+    font-size: 42px;
+}
+
+.aviso-telefonos {
+    margin-top: 35px;
+    font-weight: bold;
+}
+.horarios-club {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.horarios-club h2 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.intro-horarios {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.tarjeta-ubicacion,
+.tarjeta-horario,
+.contacto-club {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 28px;
+    background-color: #fff7fa;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}
+
+.tarjeta-ubicacion h3,
+.tarjeta-horario h3,
+.contacto-club h3 {
+    color: #d63384;
+    font-size: 24px;
+}
+
+.tarjeta-ubicacion a,
+.contacto-club a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #d63384;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.tarjeta-ubicacion a:hover,
+.contacto-club a:hover {
+    background-color: #b52a6d;
+}
+
+.dias {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.hora {
+    font-size: 30px;
+    font-weight: bold;
+    color: #d63384;
+}
+
+.numero-club {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+/* ARCO, SALUD Y LINFEDEMA */
+
+.arco-salud {
+    padding: 80px 20px;
+    background-color: white;
+    text-align: center;
+}
+
+.arco-salud-contenido {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.arco-salud h2 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.arco-intro {
+    font-size: 21px;
+    margin-bottom: 40px;
+}
+
+.beneficios-arco {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.beneficio {
+    width: 220px;
+    padding: 25px;
+    background: #fff7fa;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}
+
+.beneficio span {
+    font-size: 40px;
+}
+
+.beneficio h3 {
+    color: #d63384;
+    font-size: 21px;
+}
+
+.beneficio p {
+    line-height: 1.6;
+}
+
+.aviso-medico {
+    max-width: 800px;
+    margin: 40px auto 0;
+    padding: 20px;
+    background: #fff3f7;
+    border-left: 5px solid #d63384;
+    border-radius: 10px;
+    text-align: left;
+    line-height: 1.6;
+}
+/* ME ACABAN DE DIAGNOSTICAR */
+
+.diagnostico {
+    padding: 80px 20px;
+    background: #fff7fa;
+    text-align: center;
+}
+
+.diagnostico-contenido {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.diagnostico h2 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.diagnostico-intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.pasos-diagnostico {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.paso-diagnostico {
+    width: 220px;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}
+
+.paso-diagnostico span {
+    font-size: 38px;
+}
+
+.paso-diagnostico h3 {
+    color: #d63384;
+    font-size: 20px;
+}
+
+.paso-diagnostico p {
+    line-height: 1.6;
+}
+
+.ayuda-rapida {
+    max-width: 650px;
+    margin: 45px auto 0;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}
+
+.ayuda-rapida h3 {
+    color: #d63384;
+    font-size: 26px;
+}
+
+.ayuda-rapida a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 25px;
+    background: #d63384;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.mensaje-diagnostico {
+    max-width: 800px;
+    margin: 35px auto 0;
+    padding: 20px;
+    border-left: 5px solid #d63384;
+    background: white;
+    text-align: left;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+/* LINFEDEMA */
+
+.linfedema {
+    padding: 80px 20px;
+    background: white;
+    text-align: center;
+}
+
+.linfedema-contenido {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.linfedema h2 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.linfedema-intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.linfedema-tarjetas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.linfedema-tarjeta {
+    width: 220px;
+    padding: 25px;
+    background: #fff7fa;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+}
+
+.linfedema-tarjeta span {
+    font-size: 40px;
+}
+
+.linfedema-tarjeta h3 {
+    color: #d63384;
+}
+
+.linfedema-tarjeta p {
+    line-height: 1.6;
+}
+
+.alerta-linfedema {
+    max-width: 750px;
+    margin: 40px auto 25px;
+    padding: 22px;
+    background: #fff3f7;
+    border-left: 5px solid #d63384;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.alerta-linfedema h3 {
+    color: #d63384;
+}
+
+.boton-linfedema {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #d63384;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.boton-linfedema:hover {
+    background: #b52a6d;
+}
+section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+header {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.hero {
+    min-height: 450px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.historia,
+.que-hacemos,
+.por-que-arco,
+.linfedema,
+.unete,
+.telefonos,
+.blog,
+.contacto {
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+body {
+    width: 100%;
+}
+
+section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.historia,
+.que-hacemos,
+.por-que-arco,
+.linfedema,
+.unete,
+.telefonos,
+.blog,
+.contacto {
+    padding: 40px 8%;
+}
+
+.historia p,
+.por-que-arco p,
+.linfedema p,
+.unete p,
+.blog p,
+.contacto p {
+    max-width: 1000px;
+}
+
+.secciones {
+    max-width: 1200px;
+    margin: auto;
+    gap: 20px;
+    padding: 35px 0;
+}
+
+.tarjeta {
+    width: 320px;
+    min-height: 180px;
+}
+
+.hero {
+    min-height: 520px;
+}
+
+.hero-content {
+    max-width: 1000px;
+    width: 90%;
+}
+
+.lista-telefonos {
+    max-width: 1000px;
+}
+
+.telefono {
+    padding: 24px 30px;
+}
+.historia,
+.que-hacemos,
+.por-que-arco,
+.linfedema,
+.unete,
+.telefonos,
+.blog,
+.contacto {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 35px 40px;
+}
+
+.secciones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta {
+    width: auto;
+    min-height: 180px;
+}
+
+.lista-telefonos {
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.telefono {
+    margin: 0;
+    min-height: 120px;
+}
+
+.lista-telefonos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}@media (max-width: 900px) {
+    .secciones,
+    .lista-telefonos {
+        grid-template-columns: 1fr;
+    }
+}
+.faq {
+    padding: 50px 8%;
+    background-color: #fff7fa;
+    text-align: center;
+}
+
+.faq h2 {
+    color: #d63384;
+    font-size: 36px;
+}
+
+.intro-faq {
+    margin-bottom: 30px;
+}
+
+.faq details {
+    max-width: 900px;
+    margin: 12px auto;
+    padding: 18px 22px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.faq summary {
+    color: #d63384;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq details p {
+    margin-top: 15px;
+    line-height: 1.6;
+    .encontraras {
+    padding: 55px 6%;
+    text-align: center;
+    background-color: white;
+}
+
+.encontraras h2 {
+    color: #d63384;
+    font-size: 38px;
+    margin-bottom: 35px;
+}
+
+.grid-encontraras {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.bloque-encontraras {
+    background-color: #fff0f6;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: left;
+    min-height: 150px;
+}
+
+.bloque-encontraras h3 {
+    color: #d63384;
+    font-size: 24px;
+}
+
+.bloque-encontraras p {
+    text-align: left;
+    line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+    .grid-encontraras {
+        grid-template-columns: 1fr;
+    }
+}
